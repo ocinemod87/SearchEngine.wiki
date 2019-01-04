@@ -1,1 +1,1 @@
-![](SearchEngine/HompageImage.png       )Welcome to the SearchEngine wiki!
+Welcome to the SearchEngine wiki!
